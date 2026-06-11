@@ -1,0 +1,6 @@
+{
+  "name": "Fechamento de Grupos Bicho",
+  "description": "Gerador e conferidor de Terno e Quadra de Grupo com 5 grupos fixos e 7 variáveis (01 a 25) para o Jogo do Bicho.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
